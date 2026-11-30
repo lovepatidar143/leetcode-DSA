@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/lovepatidar143/leetcode-DSA/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3281-maximize-score-of-numbers-in-ranges](https://github.com/lovepatidar143/leetcode-DSA/tree/master/3281-maximize-score-of-numbers-in-ranges) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/lovepatidar143/leetcode-DSA/tree/master/3286-find-a-safe-walk-through-a-grid) |
+| [3309-maximum-possible-number-by-binary-concatenation](https://github.com/lovepatidar143/leetcode-DSA/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/lovepatidar143/leetcode-DSA/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/lovepatidar143/leetcode-DSA/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/lovepatidar143/leetcode-DSA/tree/master/3483-unique-3-digit-even-numbers) |
@@ -377,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1915-number-of-wonderful-substrings](https://github.com/lovepatidar143/leetcode-DSA/tree/master/1915-number-of-wonderful-substrings) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/lovepatidar143/leetcode-DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/lovepatidar143/leetcode-DSA/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
+| [3309-maximum-possible-number-by-binary-concatenation](https://github.com/lovepatidar143/leetcode-DSA/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/lovepatidar143/leetcode-DSA/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/lovepatidar143/leetcode-DSA/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/lovepatidar143/leetcode-DSA/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -421,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/lovepatidar143/leetcode-DSA/tree/master/2171-removing-minimum-number-of-magic-beans) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/lovepatidar143/leetcode-DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/lovepatidar143/leetcode-DSA/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
+| [3309-maximum-possible-number-by-binary-concatenation](https://github.com/lovepatidar143/leetcode-DSA/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/lovepatidar143/leetcode-DSA/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/lovepatidar143/leetcode-DSA/tree/master/3483-unique-3-digit-even-numbers) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/lovepatidar143/leetcode-DSA/tree/master/3499-maximize-active-section-with-trade-i) |
